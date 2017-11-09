@@ -18,13 +18,20 @@
 
   As noted earlier, Flask was written for easy creation of web apps, and initial deployment was very easy. However, the biggest problem we ran into was an issue with how files are passed to the browser. Specifically, we noticed that upon saving CSS files and reloading the local host, the host would hold old versions of the stylesheet. After lots of research, the root of the problem was determined to be an issue with the way that browsers interface with the Flask application to determine whether to access cached style files or re-evaluate them. The fix function to this problem was found in an open source forum, and appropriate citations are noted in the app.py code. 
 
-# Databases Management
+# Database Management
 
   At the beginning stages of our project, to ensure that we had the overall structure, link referencing, and basic design paradigms implemented correctly, we used a fairly rudimentary file structure, using an html template file for each individual book (e.g., HarryPotter.html). However, in the second stage of the project we needed a flexible way for our website to access all several hundred instances of books/authors/publishers available in our data source.
 
   To solve this problem, we created a PostgreSQL instance using the Google Cloud SQL platform. PostgreSQL has many advantages over the other databases options for our specific project such as:
 1. The fundamental theories of relational databases are wider known and more easily learned by the members of our group with no database management experience as compared to more abstract paradigms like the NoSQL databases.
 2. PostgreSQL has better capabilities to handle large amounts of data compared to SQLite, and our large dataset necessitated these extra capabilities.
-3. Compared to MySQL, the most similar product to PostgreSQL, PostgreSQL has stricter data integrity requirements and more standard syntax, both important for relatively inexperienced group members ([source](https://insights.dice.com/2015/03/19/why-i-choose-postgresql-over-mysqlmariadb/) )
+3. Compared to MySQL, the most similar product to PostgreSQL, PostgreSQL has stricter data integrity requirements and more standard syntax, both important for relatively inexperienced group members ([source](https://insights.dice.com/2015/03/19/why-i-choose-postgresql-over-mysqlmariadb/))
+4. With the short time constraints of the project, the fact that more of our group members were familiar with PostgreSQL than any other database management system was also advantage of using PostgreSQL.
 
+  Google Cloud Apps are implemented such that it is easy to set up an interface between our Google Cloud App and our Google Cloud SQL instance. In our app code, we used Flask-SQLAlchemy to populate the database with our data source. SQL-Alchemy is an ORM (Object-Relational Mapper) that allows execution of SQL commands on our Postgres instance using Python syntax. This allows for a few benefits:
+1. The database implementation code can be stored and easily integrated with the code for the rest of the project. 
+2. Group members with no SQL DDL/DML command writing experience can modify the database.
 
+Flask-SQLAlchemy is simply a version of SQLAlchemy that is optimized to work closely with our Flask app framework.
+
+Over the course of creating and implementing the database, we found that having multiple group members with past database experience was a huge asset. Concepts such as database instance and user instance creation, authorization (security) settings, and checking database characteristics using the psql command line interface when group members had problems downloading the pgAdmin GUI could have taken several hours to understand without previous Postgres knowledge. Still, understanding the concepts of URI environment variables, localhost database access for local website hosting vs. Google Cloud SQL access for cloud deployment took lots of reading to fully understand.
