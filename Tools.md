@@ -1,6 +1,6 @@
 # Tools Used
 
-### Front End Development
+## Front End Development
 
 ![](http://jakubchadim.cz/img/icons/bootstrap.svg)
 
@@ -10,7 +10,7 @@
 
    In terms of embedding media, we worked only with static images in the HTML files, which were actually clunkier and more variable than expected. For the sake of uniformity and graphic design, we had to continually modify the CSS to strike some balance between size uniformity of pictures and quality of photos. This work was especially heavy in the About Us page, where multiple photos in the same website made it more obvious if the photo sizes differed too much.
 
-### Back End Development
+## Back End Development
 
 ![](https://www.librato.com/images/integrations/logos/logo-flask.svg)
 
@@ -22,7 +22,7 @@
 
   As noted earlier, Flask was written for easy creation of web apps, and initial deployment was very easy. However, the biggest problem we ran into was an issue with how files are passed to the browser. Specifically, we noticed that upon saving CSS files and reloading the local host, the host would hold old versions of the stylesheet. After lots of research, the root of the problem was determined to be an issue with the way that browsers interface with the Flask application to determine whether to access cached style files or re-evaluate them. The fix function to this problem was found in an open source forum, and appropriate citations are noted in the app.py code. 
 
-### Database Management
+## Database Management
 
 ![](https://images.contentful.com/k49d63tr8kcn/6dLrIgah3iSQIYsK6o2a6Y/6feb8125cf5ac7a11b39bfc7cda67614/google-cloud-sql-postgres_logo_240x90_web.svg)
 
