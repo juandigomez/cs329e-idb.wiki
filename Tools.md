@@ -22,8 +22,9 @@
 
   At the beginning stages of our project, to ensure that we had the overall structure, link referencing, and basic design paradigms implemented correctly, we used a fairly rudimentary file structure, using an html template file for each individual book (e.g., HarryPotter.html). However, in the second stage of the project we needed a flexible way for our website to access all several hundred instances of books/authors/publishers available in our data source.
 
-  To solve this problem, we created a PostgreSQL instance using the Google Cloud SQL platform. PostgreSQL has many advantages over the other databases options such as:
-1. fdsfs
-2. fdsjl
+  To solve this problem, we created a PostgreSQL instance using the Google Cloud SQL platform. PostgreSQL has many advantages over the other databases options for our specific project such as:
+1. The fundamental theories of relational databases are wider known and more easily learned by the members of our group with no database management experience as compared to more abstract paradigms like the NoSQL databases.
+2. PostgreSQL has better capabilities to handle large amounts of data compared to SQLite, and our large dataset necessitated these extra capabilities.
+3. Compared to MySQL, the most similar product to PostgreSQL, PostgreSQL has stricter data integrity requirements and more standard syntax, both important for relatively inexperienced group members ([source](https://insights.dice.com/2015/03/19/why-i-choose-postgresql-over-mysqlmariadb/) )
 
 
