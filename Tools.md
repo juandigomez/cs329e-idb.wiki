@@ -1,7 +1,5 @@
 # Tools Used
 
-![](https://raw.githubusercontent.com/cs327e-fall2017/327db/master/final-project/Difference%20in%20Average%20Rating%20by%20Genre.jpg?token=AcStoCEznW1zzGScdSiYvQ7H2XZtKmNiks5aDSvUwA%3D%3D)
-
 ## Front End Development
 
 ![](http://jakubchadim.cz/img/icons/bootstrap.svg)
