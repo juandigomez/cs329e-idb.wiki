@@ -7,6 +7,8 @@
 
    In terms of embedding media, we worked only with static images in the HTML files, which were actually clunkier and more variable than expected. For the sake of uniformity and graphic design, we had to continually modify the CSS to strike some balance between size uniformity of pictures and quality of photos. This work was especially heavy in the About Us page, where multiple photos in the same website made it more obvious if the photo sizes differed too much.
 
+![](http://jakubchadim.cz/img/icons/bootstrap.svg)
+
 ### Back End Development
    For the back end of our website, our group used Python and Flask. From a technological standpoint, Python was a good choice because Python is written for rapid scripting and readability, both important for this short-term project. The biggest drawback of Python is speed, but since our website will have a comparatively small audience and low computational requirements, this will not be an issue. Additionally, from a project management perspective, Python is the language that all of our group members are most familiar with – an important characteristic considering the short deadline.
 
