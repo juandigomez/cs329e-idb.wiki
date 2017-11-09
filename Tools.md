@@ -18,7 +18,7 @@
 
   As noted earlier, Flask was written for easy creation of web apps, and initial deployment was very easy. However, the biggest problem we ran into was an issue with how files are passed to the browser. Specifically, we noticed that upon saving CSS files and reloading the local host, the host would hold old versions of the stylesheet. After lots of research, the root of the problem was determined to be an issue with the way that browsers interface with the Flask application to determine whether to access cached style files or re-evaluate them. The fix function to this problem was found in an open source forum, and appropriate citations are noted in the app.py code. 
 
-# Database Management
+### Database Management
 
   At the beginning stages of our project, to ensure that we had the overall structure, link referencing, and basic design paradigms implemented correctly, we used a fairly rudimentary file structure, using an html template file for each individual book (e.g., HarryPotter.html). However, in the second stage of the project we needed a flexible way for our website to access all several hundred instances of books/authors/publishers available in our data source.
 
