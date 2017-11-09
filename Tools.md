@@ -16,9 +16,9 @@
 
    Another reason that Flask was the best framework for this project is that Flask has fantastic database management; in the next stage of our website we will use the ORM Flask-SQLAlchemy to communicate with a PostgreSQL database. Additionally, the Flask code used in this stage of the project is somewhat boilerplate, used mostly to set up a skeleton structure of the website to have a strong formatted foundational site before implementing the backend database. Data storage and querying using PostgreSQL and Flask-SQLAlchemy will clean this up.
 
-  Concerning Flask implementation, we have 3 Models: Book, Author, and Publisher, which all reference each other. Model URLs simply have the name of the model following the main website URL, while the suffix of the URLs of the model instances are of the form “/<model_name>-<instance-name>/”, for example, “/book-Enders_Game/”. Note that the model name is all lowercase, while the instance-name is the entire name of the instance separated by underscores.
-
   As noted earlier, Flask was written for easy creation of web apps, and initial deployment was very easy. However, the biggest problem we ran into was an issue with how files are passed to the browser. Specifically, we noticed that upon saving CSS files and reloading the local host, the host would hold old versions of the stylesheet. After lots of research, the root of the problem was determined to be an issue with the way that browsers interface with the Flask application to determine whether to access cached style files or re-evaluate them. The fix function to this problem was found in an open source forum, and appropriate citations are noted in the app.py code. 
+
+![](https://www.librato.com/images/integrations/logos/logo-flask.svg)
 
 ### Database Management
 
@@ -36,4 +36,4 @@
 
 Flask-SQLAlchemy is simply a version of SQLAlchemy that is optimized to work closely with our Flask app framework.
 
-Over the course of creating and implementing the database, we found that having multiple group members with past database experience was a huge asset. Concepts such as database instance and user instance creation, authorization (security) settings, and checking database characteristics using the psql command line interface when group members had problems downloading the pgAdmin GUI could have taken several hours to understand without previous Postgres knowledge. Still, understanding the concepts of URI environment variables, localhost database access for local website hosting vs. Google Cloud SQL access for cloud deployment took lots of reading to fully understand.
+For our individual implementation, we have 3 Models: Book (attributes such as ISBN, author), Author (attributes such as date of birth and alma mater), and Publisher (attributes such as website and description), which all reference each other. Over the course of creating and implementing the database, we found that having multiple group members with past database experience was a huge asset. Concepts such as database instance and user instance creation, authorization (security) settings, and checking database characteristics using the psql command line interface when group members had problems downloading the pgAdmin GUI could have taken several hours to understand without previous Postgres knowledge. Still, understanding the concepts of URI environment variables, localhost database access for local website hosting vs. Google Cloud SQL access for cloud deployment took lots of reading to fully understand.
