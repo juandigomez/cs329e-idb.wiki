@@ -1,6 +1,6 @@
 # group8books
 
-Welcome to our website! This is the final website project for The CS329E - Elements of Software Engineering at the University of Texas at Austin, Fall 2017. The data source for all of our information can be found [here](http://www.cs.utexas.edu/~fares/cs329ef17/CS%20373_files/tutorials/books.json) or in the [books.json file of our repo](https://github.com/juandigomez/cs329e-idb/blob/master/books.json).
+Welcome to our website! This is the final website project for The CS329E - Elements of Software Engineering at the University of Texas at Austin, Fall 2017. The data source used to populate the database from which our website pulls can be found [here](http://www.cs.utexas.edu/~fares/cs329ef17/CS%20373_files/tutorials/books.json) or in the [books.json file of our repo](https://github.com/juandigomez/cs329e-idb/blob/master/books.json).
 
 ## Group Members
   *  Zach Quinlan
