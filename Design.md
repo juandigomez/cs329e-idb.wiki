@@ -1,6 +1,7 @@
 ![Flow Chart](https://github.com/juandigomez/cs329e-idb/blob/master/static/images/group8bookswikiFLOW.jpg)
 This flow chart diagrams the several paths between every link and separate page on the website.
 # Data Source
-
+As seen in the previous project, we decided to use the books API. The books API contains various attributes about the individual book as well as attributes for the author of the book and the publisher of the book. Books have attributes including google_id, title, isbn, publication_date, image_url, description and publisher. Authors have attributes of born, name, education, nationality, description, alma_mater, wikipedia_url and image_url. Publishers have attributes of wikipedia_url, name, description, owner, image_url, website.
 
 # Data Models
+To store the information described in the Data Source section, we created models using sqlalchemy and stored them in a postgresql instance created in GCP. These models were created in a python script which is refrenced in our create_db script creates and populates the database. Each model is stored as a table, so there are three tables total: Books, Authors, Publishers. Each table has columns that contain information about the attributes described in the data source. When the app.py script is deployed, the create_db script is reference which tells it create the database with the information described in models.py and populate it usingthe information found in the books.json file.
