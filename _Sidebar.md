@@ -2,4 +2,4 @@
 # [[Introduction]]
 # [[Design]]
 # [[Tools]]
-# [[Hostinh]]
+# [[Hosting]]
