@@ -1,5 +1,6 @@
 # [[Home]]
 # [[Introduction]]
+# [[Stories]]
 # [[Design]]
 # [[Tools]]
 # [[Hosting]]
