@@ -4,6 +4,7 @@ For estimation, we used [planitpoker.com](https://www.planitpoker.com/board/#/ro
 ![](https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_1489699663/planitpoker.jpg)
 
 ### 1. As a casual user, I want to be able to easily navigate the website from a central page.
+* Average Story Points: 1.5
 ### 2. As a researcher, I want the ability to search the website for keywords. 
 ### 3. As a teacher, I want a visually appealing website to make using the website more engaging for myself and my students. 
 ### 4. As a student, I want embedded hyperlinks so that I can quickly navigate to related pages without resorting to going back to the home or index page.
