@@ -12,6 +12,7 @@
 
    For the second version of the website, the CSS was simplified in two parts: the existing pages were made more uniform and improved upon to look cleaner, and the navigation bar was produced using Bootstrap. While several changes had to be implemented to guarantee the navigation bar, the new feature looks much cleaner and has much more functionality built in than could ever be created from HTML and CSS alone. Bootstrap also helped mediate the uniformity of the graphic design because it was implemented with the switch from a static website with a few tables to a dynamic website with many individual pages.
 
+   Finally, for the last part of the website, the search bars were created with a mix of Bootstrap code for the design and JavaScript for the functionality. While it was easier to implement these tools because of their previous uses with the navigation bar and the sort table functionality, this was the first time that the two tools worked together. By combining the designs from Bootstrap and the flexibility of JavaScript in creating effects on the webpage, it was much easier to create a functioning search bar, and we were actually able to improve the search bar from a one-time engine to one that can be re-used without refreshing the page.
 
 ## Back End Development
 
