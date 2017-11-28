@@ -29,5 +29,7 @@ For estimation, we used [planitpoker.com](https://www.planitpoker.com/board/#/ro
 * Team Estimate: 40
 ### 9. As a teacher wondering about the credibility of the website, I want information on each of the contributors to confirm their credibility.
 * Average Story Points: 1.25
+* Team Estimate: 3
 ### 10. As a user, I want a navbar to navigate between the most important sections of the website quickly.
 * Average Story Points: 7.75
+* Team Estimate: 8
